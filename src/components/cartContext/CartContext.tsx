@@ -30,7 +30,7 @@ export default function CartContextProvider({children}:{children: ReactNode}){
     const session =useSession()
 async function getCart(){
     setIsLoading(true)
-const response=await fetch('http://localhost:3000/api/get-cart')
+const response=await fetch('/api/get-cart')
 const data:CartResponse =await response.json()
 setCartData(data)
 

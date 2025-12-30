@@ -22,7 +22,7 @@ export default function WishListContextProvider({children}:{children: ReactNode}
     const [wishListData, setWishListData] = useState<WishListResponse | null>(null)
     async function getWishList(){
         setIsLoading(true)
-        const response=await fetch('http://localhost:3000/api/get-wishList')
+        const response=await fetch('/api/get-wishList')
    const data:WishListResponse=await response.json()
     setWishListData(data)
     console.log(data)
